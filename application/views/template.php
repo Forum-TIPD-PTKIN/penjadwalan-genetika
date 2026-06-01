@@ -59,7 +59,7 @@
                     <div class="row">
                         <div class="col-md-12">
                             <div class="footer">
-                                <p><small>Copyright © 2023. All rights reserved. Created by <a href="https://inspirasicoding.wordpress.com">OnnyThea</a>.</small></p>
+                                <p><small>Copyright © 2023. All rights reserved. Created by <a href="https://inspirasikoding.wordpress.com">OnnyThea</a>.</small></p>
                             </div>
                         </div>
                     </div>
